@@ -1,0 +1,21 @@
+# Requires Python >= 3.10
+torch>=2.0
+transformers>=4.40
+datasets>=2.18
+sentence-transformers>=2.7
+accelerate>=0.29
+peft>=0.10
+evaluate
+rouge-score
+nltk
+bert-score
+pandas
+numpy
+scikit-learn
+tqdm
+wandb
+python-dotenv
+jupyter
+black
+flake8
+spacy
